@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Datasets, trained weights, experiment outputs and local scratch files.
+/data/
+/results/
+/output/
+/tmp/
+
+# Report/presentation sources and generation tools stay local.
+/templates/
+/*.tex
+/*.sty
+/*.bib
+/*.zip
+/build_report.ps1
+/README.txt
+/requirements-materials.txt
+/experiments/make_table.py
+/experiments/prepare_materials.py
+/experiments/package_materials.py
+/experiments/verify_materials.py
+
+# LaTeX build intermediates.
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk

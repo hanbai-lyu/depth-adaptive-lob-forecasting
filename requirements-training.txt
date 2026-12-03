@@ -1,0 +1,3 @@
+# Recorded experiment environment: Python 3.12.14, CPU, four threads.
+numpy==2.5.4
+torch==2.15.0
